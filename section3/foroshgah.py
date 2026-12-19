@@ -1,6 +1,10 @@
 
 
 
+
+
+
+
 sabad_kharid=""
 kif_pol=500
 tedad_shir_mojod=10
@@ -34,6 +38,7 @@ while True:
                                 sabad_kharid+="shir,"
                                 gheimat_kol+=gheimat_shir
                                 kif_pol-=gheimat_shir
+                                tedad_shir_mojod-=tedad_shir
                                 print(f"baghi mande kif pol barabar ast ba:{kif_pol}")
                                 print(f"sabad_kharid shoma barabar ast ba:{sabad_kharid}")
 
@@ -52,6 +57,7 @@ while True:
                                 sabad_kharid+="dogh,"
                                 gheimat_kol+=gheimat_dogh
                                 kif_pol-=gheimat_dogh
+                                tedad_dogh_mojod-=tedad_dogh
                                 print(f"baghi mande kif pol barabar ast ba:{kif_pol}")
                                 print(f"sabad_kharid shoma barabar ast ba:{sabad_kharid}")
 
@@ -70,6 +76,7 @@ while True:
                                 sabad_kharid+="mast,"
                                 gheimat_kol+=gheimat_mast
                                 kif_pol-=gheimat_mast
+                                tedad_mast_mojod-=tedad_mast
                                 print(f"baghi mande kif pol barabar ast ba:{kif_pol}")
                                 print(f"sabad_kharid shoma barabar ast ba:{sabad_kharid}")
 
@@ -88,6 +95,7 @@ while True:
                                 sabad_kharid+="noshabe,"
                                 gheimat_kol+=gheimat_noshabe
                                 kif_pol-=gheimat_noshabe
+                                tedad_noshabe_mojod-=tedad_noshabe
                                 print(f"baghi mande kif pol barabar ast ba:{kif_pol}")
                                 print(f"sabad_kharid shoma barabar ast ba:{sabad_kharid}")
                     case"5":
@@ -112,6 +120,18 @@ while True:
                 continue
 
     break
+
+
+
+
+
+
+
+
+
+
+        
+
 
 
 
